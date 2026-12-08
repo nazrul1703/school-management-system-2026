@@ -1,0 +1,8 @@
+PySide6
+SQLAlchemy
+psycopg[binary]
+python-dotenv
+ReportLab
+openpyxl
+Pillow
+matplotlib
